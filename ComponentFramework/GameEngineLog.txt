@@ -1,0 +1,33 @@
+Mon Dec  8 21:54:26 2025
+[INFO]: Starting the SceneManager
+[INFO]: OpenGL version: 4.6.0 - Build 31.0.101.2114
+[INFO]: Graphics card vendor Intel
+[INFO]: Graphics card name Intel(R) UHD Graphics
+[INFO]: GLSL Version 4.60 - Build 31.0.101.2114
+[INFO]: Created Scene3: 
+[INFO]: Loading assets Scene3: 
+[INFO]: Uniforms:
+"modelMatrix" loc:2
+"projectionMatrix" loc:0
+"viewMatrix" loc:1
+"skybox" loc:3
+
+[INFO]: Uniforms:
+"modelMatrix" loc:1
+"viewMatrix" loc:0
+"tessLevelInner" loc:2
+"tessLevelOuter" loc:3
+"heightMap" loc:4
+"lightPos" loc:5
+"projectionMatrix" loc:6
+"diffuseMap" loc:7
+"normalMap" loc:8
+
+[INFO]: Uniforms:
+"projectionMatrix" loc:1
+"viewMatrix" loc:2
+"skybox" loc:0
+
+[INFO]: Deleting the SceneManager
+[INFO]: Deleting assets Scene3: 
+[INFO]: Deleted Scene3: 
